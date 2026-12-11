@@ -1,0 +1,16 @@
+
+# KiCad temporary files
+*-backups/
+*.lck
+*.kicad_prl
+*.sch-bak
+*.pcb-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad history
+.history/
+
+# Operating system
+Thumbs.db
+.DS_Store
